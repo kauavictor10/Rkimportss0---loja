@@ -78,11 +78,15 @@ const F = (nome) => [`img/fotos/${nome}.webp`];
 const FOTOS_18P = { bordo: F('iphone-18-pro-bordo'), glacial: F('iphone-18-pro-glacial'), prateado: F('iphone-18-pro-prateado'), preto: F('iphone-18-pro-preto') };
 const FOTOS_17P = { 'laranja-cosmico': F('iphone-17-pro-laranja-cosmico'), 'azul-profundo': F('iphone-17-pro-azul-profundo'), prateado: F('iphone-17-pro-prateado') };
 const FOTOS_17PM = { ...FOTOS_17P, prateado: F('iphone-17-pro-max-prateado') };
-const FOTOS_17 = { lavanda: F('iphone-17-lavanda') };
-const FOTOS_16 = { ultramarino: F('iphone-16-ultramarino'), rosa: F('iphone-16-plus-rosa'), preto: F('iphone-16-preto') };
-const FOTOS_16P = { 'titanio-deserto': F('iphone-16-pro-titanio-deserto'), 'titanio-natural': F('iphone-16-pro-titanio-natural') };
-const FOTOS_15 = { azul: F('iphone-15-azul'), rosa: F('iphone-15-rosa') };
-const FOTOS_15P = { 'titanio-natural': F('iphone-15-pro-titanio-natural'), 'titanio-azul': F('iphone-15-pro-titanio-azul') };
+const FOTOS_17 = { lavanda: F('iphone-17-lavanda'), salvia: F('iphone-17-salvia'), branco: F('iphone-17-branco'), preto: F('iphone-17-preto'), 'azul-nevoa': F('iphone-17-azul-nevoa') };
+const FOTOS_16 = { ultramarino: F('iphone-16-ultramarino'), rosa: F('iphone-16-plus-rosa'), preto: F('iphone-16-preto'), 'verde-acinzentado': F('iphone-16-verde-acinzentado'), branco: F('iphone-16-branco') };
+const FOTOS_16P = { 'titanio-deserto': F('iphone-16-pro-titanio-deserto'), 'titanio-natural': F('iphone-16-pro-titanio-natural'), 'titanio-branco': F('iphone-16-pro-titanio-branco'), 'titanio-preto': F('iphone-16-pro-titanio-preto') };
+const FOTOS_15 = { azul: F('iphone-15-azul'), rosa: F('iphone-15-rosa'), preto: F('iphone-15-preto'), verde: F('iphone-15-verde'), amarelo: F('iphone-15-amarelo') };
+const FOTOS_15P = { 'titanio-natural': F('iphone-15-pro-titanio-natural'), 'titanio-azul': F('iphone-15-pro-titanio-azul'), 'titanio-branco': F('iphone-15-pro-titanio-branco'), 'titanio-preto': F('iphone-15-pro-titanio-preto') };
+const FOTOS_14PM = { 'preto-espacial': F('iphone-14-pro-max-preto-espacial'), prateado: F('iphone-14-pro-max-prateado'), 'roxo-profundo': F('iphone-14-pro-max-roxo-profundo'), dourado: F('iphone-14-pro-max-dourado') };
+const FOTOS_14 = { 'meia-noite': F('iphone-14-meia-noite'), estelar: F('iphone-14-estelar'), azul: F('iphone-14-azul'), roxo: F('iphone-14-roxo'), amarelo: F('iphone-14-amarelo'), vermelho: F('iphone-14-vermelho') };
+const FOTOS_13PM = { grafite: F('iphone-13-pro-grafite'), prateado: F('iphone-13-pro-prateado'), 'verde-alpino': F('iphone-13-pro-verde-alpino'), dourado: F('iphone-13-pro-dourado'), 'azul-sierra': F('iphone-13-pro-azul-sierra') };
+const FOTOS_13 = { 'meia-noite': F('iphone-13-meia-noite'), estelar: F('iphone-13-estelar'), rosa: F('iphone-13-rosa'), verde: F('iphone-13-verde'), vermelho: F('iphone-13-vermelho'), azul: F('iphone-13-azul') };
 
 const AMBAS = ['lacrado', 'seminovo'];
 const SEMI = ['seminovo'];
@@ -101,11 +105,11 @@ export const MODELOS = [
   { id: 'iphone-16', modelo: 'iPhone 16', geracao: 16, condicoes: AMBAS, armazenamentos: GB_128, cores: C16, fotosPorCor: FOTOS_16 },
   { id: 'iphone-15-pro', modelo: 'iPhone 15 Pro', geracao: 15, condicoes: AMBAS, armazenamentos: GB_128, cores: C15P, fotosPorCor: FOTOS_15P },
   { id: 'iphone-15', modelo: 'iPhone 15', geracao: 15, condicoes: AMBAS, armazenamentos: GB_128, cores: C15, fotosPorCor: FOTOS_15 },
-  { id: 'iphone-14-pro-max', modelo: 'iPhone 14 Pro Max', geracao: 14, condicoes: SEMI, armazenamentos: GB_128, cores: C14PM, visual: 'square-pro' },
-  { id: 'iphone-14-plus', modelo: 'iPhone 14 Plus', geracao: 14, condicoes: SEMI, armazenamentos: GB_128, cores: C14, visual: 'dual-diagonal' },
-  { id: 'iphone-14', modelo: 'iPhone 14', geracao: 14, condicoes: SEMI, armazenamentos: GB_128, cores: C14, visual: 'dual-diagonal' },
-  { id: 'iphone-13-pro-max', modelo: 'iPhone 13 Pro Max', geracao: 13, condicoes: SEMI, armazenamentos: GB_128, cores: C13PM, visual: 'square-pro' },
-  { id: 'iphone-13', modelo: 'iPhone 13', geracao: 13, condicoes: SEMI, armazenamentos: GB_128, cores: C13, visual: 'dual-diagonal' },
+  { id: 'iphone-14-pro-max', modelo: 'iPhone 14 Pro Max', geracao: 14, condicoes: SEMI, armazenamentos: GB_128, cores: C14PM, fotosPorCor: FOTOS_14PM, visual: 'square-pro' },
+  { id: 'iphone-14-plus', modelo: 'iPhone 14 Plus', geracao: 14, condicoes: SEMI, armazenamentos: GB_128, cores: C14, fotosPorCor: FOTOS_14, visual: 'dual-diagonal' },
+  { id: 'iphone-14', modelo: 'iPhone 14', geracao: 14, condicoes: SEMI, armazenamentos: GB_128, cores: C14, fotosPorCor: FOTOS_14, visual: 'dual-diagonal' },
+  { id: 'iphone-13-pro-max', modelo: 'iPhone 13 Pro Max', geracao: 13, condicoes: SEMI, armazenamentos: GB_128, cores: C13PM, fotosPorCor: FOTOS_13PM, visual: 'square-pro' },
+  { id: 'iphone-13', modelo: 'iPhone 13', geracao: 13, condicoes: SEMI, armazenamentos: GB_128, cores: C13, fotosPorCor: FOTOS_13, visual: 'dual-diagonal' },
 ];
 
 // Outros produtos (Apple Watch, AirPods, iPad, JBL, acessórios) — em breve.
